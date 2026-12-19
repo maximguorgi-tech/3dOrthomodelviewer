@@ -1,9 +1,11 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>.wesave{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9999;background:#fff;border:1px solid #c9d6ea;border-radius:14px;box-shadow:0 12px 40px rgba(15,30,60,.25);padding:14px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;max-width:calc(100% - 24px);font-size:14px}.wesave div{flex:1 1 220px;display:flex;flex-direction:column;gap:2px}.wesave span{color:#5d6a66;font-size:12.5px}.wesave button{min-height:44px;padding:0 16px}
+#tsave.saved{color:#1d7a46}</style>
+</head><body>
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}table.mini{border-collapse:collapse;width:100%;font-size:12.5px;margin:6px 0}table.mini th,table.mini td{padding:3px 6px;text-align:left;border-bottom:1px solid var(--line,#e3e6ea)}table.mini th{font-weight:600;color:var(--muted,#667)}
 i.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
 </style><title>WeAlign</title>
 <meta name="description" content="WeAlign: orthodontic workstation for intraoral scans: segmentation, Bolton and arch analysis, photo and CBCT superimposition, virtual setup.">
-<link rel="icon" type="image/png" href="data:image/png;base64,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"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="WeAlign"><meta name="application-name" content="WeAlign"><meta name="theme-color" content="#2f62b0">
+<link rel="icon" type="image/png" href="data:image/png;base64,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"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="WeAlign"><meta name="application-name" content="WeAlign"><meta name="theme-color" content="#2f62b0">
 </head><body>
 <style>
 /* Layout: one-screen app. Toolbar on top, 3D stage fills the rest; model panel floats top-left, tool sheet top-right, view bar bottom-centre. */
@@ -436,6 +438,9 @@ details.vproto ol,details.vproto ul{padding-left:18px;margin:6px 0}
     <section class="card sheet" id="tpanel" hidden aria-label="Segmentation">
       <h3>Segmentation <button class="primary" id="tfind">Find teeth</button></h3>
       <div class="status" id="tstatus">Finds each tooth along the arch and measures its mesiodistal width. Check the boundaries before using the numbers.</div>
+      <div class="dgroup"><span class="sub">Tooth necks</span>
+        <div class="seg" id="tneck" role="group" aria-label="Tooth necks"><button data-n="gumline" aria-pressed="true">Gum line</button><button data-n="classic" aria-pressed="false">Classic</button></div>
+        <p class="help">Gum line takes each tooth down to its gingival margin as one rounded outline, divides neighbours at their contact, and marks each gingival zenith (orange). Classic is the earlier method. Press Find teeth again after changing it.</p></div>
       <div class="dgroup">
         <span class="sub">Tooth chart</span>
         <div class="seg" id="tjaw" role="group" aria-label="Arch"><button data-j="upper" aria-pressed="true">Upper arch</button><button data-j="lower" aria-pressed="false">Lower arch</button></div>
@@ -4623,10 +4628,10 @@ function segmentJaw(Vraw,index,frame,jaw,opts={}){
   const topo=buildTopology(V,wd.T), Kc=concavity(V,topo);
   // scan colour, when there is any: enamel is pale, gum is pink, and the colour edge is the gingival margin
   const mask=opts.colors?enamelMask(n,topo,opts.colors,wd.remap,V):null;
-  // per-vertex hue (yellow 0 .. pink 1) and brightness, for checking each tooth against its own crown colour
+  // per-vertex redness (a*) and brightness, for checking each tooth against its own crown colour
   let hueV=null, lumV=null;
   if(mask){ hueV=new Float32Array(n); lumV=new Float32Array(n); const c=new Uint16Array(n), C=opts.colors;
-    for(let i=0;i<wd.remap.length;i++){ const j=wd.remap[i], r=C[3*i], g=C[3*i+1], b=C[3*i+2]; hueV[j]+=(r-g)/Math.max(r-b,0.08*r,0.01); lumV[j]+=(r+g+b)/3; c[j]++; }
+    for(let i=0;i<wd.remap.length;i++){ const j=wd.remap[i], r=C[3*i], g=C[3*i+1], b=C[3*i+2]; hueV[j]+=redness(r,g,b); lumV[j]+=(r+g+b)/3; c[j]++; }
     for(let i=0;i<n;i++) if(c[i]){ hueV[i]/=c[i]; lumV[i]/=c[i]; } }
   const crownPts=mask?band.filter(i=>mask[i]):band;
 
@@ -4693,7 +4698,9 @@ function segmentJaw(Vraw,index,frame,jaw,opts={}){
   for(let q=0,j=0;q<LUTN;q++){ const ph=(q+0.5)/LUTN*2*Math.PI-Math.PI; while(j<NC-1&&CPH[j+1]<=ph) j++; lut[q]=j; }
   const phMin=CPH[0], phMax=CPH[NC-1];
 
-  const st={jaw,frame:f,n,V,remap:wd.remap,X,H,Z,top,cx,cz,NC,CX,CZ,TX,TZ,NX,NZ,CPH,lut,phMin,phMax,total,topo,K:Kc,mask,hueV,lumV};
+  const st={jaw,frame:f,n,V,remap:wd.remap,X,H,Z,top,cx,cz,NC,CX,CZ,TX,TZ,NX,NZ,CPH,lut,phMin,phMax,total,topo,T:wd.T,K:Kc,mask,hueV,lumV,
+    // the neck method: classic (as grown) or gumline (taken down to a smoothed gum line); chosen in the Segmentation panel
+    neckMode:opts.neckMode||(()=>{ try{ return localStorage.getItem('wealign-neck2')||'gumline'; }catch(_){ return 'gumline'; } })()};
   // 2. project every point onto the curve (s = position along the arch, d = buccal(+)/lingual(-) offset)
   const S=new Float32Array(n), D=new Float32Array(n);
   for(let i=0;i<n;i++){ const r=project(st,X[i],Z[i]); S[i]=r?r.s:-1; D[i]=r?r.d:0; }
@@ -4818,6 +4825,8 @@ function segmentJaw(Vraw,index,frame,jaw,opts={}){
   st.midS=st.bounds[bestSol.nA];
   // 7. grow each tooth from a seed in the middle of its crown; growth is slowed in concave valleys,
   //    so neighbouring teeth and the gum meet along the gingival margin and the interproximal grooves
+  // the teeth now grow over the extended enamel reading (necks included)
+  if(st.mask&&st.mask.neck) st.mask=st.mask.neck;
   st.alpha=opts.alpha!=null?opts.alpha:3;
   st.seeds=[]; for(let t=0;t<st.bounds.length-1;t++) st.seeds.push(seedFromInterval(st,st.bounds[t],st.bounds[t+1]));
   st.gumSeeds=gumSeeds(st);
@@ -4940,16 +4949,21 @@ function concavity(V,topo){
 
 // ---------------- enamel / gum from scan colour ----------------
 // colours: per raw vertex rgb (0-1). Returns 1 for enamel, 0 for gum, or null when the colours do not separate the two.
+// redness of a colour: CIELab a* (green - / red +) from linear RGB (scan colours are kept linear). On intraoral scans
+// enamel and dentine sit near a* 3-8 and gum near 15-30, in two clear peaks; the palate, pale gum and grey shading on
+// enamel (fissures, shadows) stay on the right sides, which a hue ratio of r, g and b did not.
+function redness(r,g,b){ const fx=t=>t>0.008856?Math.cbrt(t):7.787*t+16/116;
+  const X=(0.4124*r+0.3576*g+0.1805*b)/0.95047, Y=0.2126*r+0.7152*g+0.0722*b; return 500*(fx(X)-fx(Y)); }
 function enamelMask(n,topo,colors,remap,V){
   const sum=new Float64Array(n), cnt=new Uint16Array(n);
-  // hue between yellow (enamel, dentine, even the yellowish neck) and pink (gum, pale gum too): (r-g)/(r-b); near-white counts as enamel
-  for(let i=0;i<remap.length;i++){ const j=remap[i], r=colors[3*i], g=colors[3*i+1], b=colors[3*i+2]; sum[j]+=(r-g)/Math.max(r-b,0.08*r,0.01); cnt[j]++; }
+  // redness (a*): enamel, dentine and even the yellowish neck are low; gum, pale gum and palate are higher
+  for(let i=0;i<remap.length;i++){ const j=remap[i]; sum[j]+=redness(colors[3*i],colors[3*i+1],colors[3*i+2]); cnt[j]++; }
   let x=new Float32Array(n); for(let i=0;i<n;i++) x[i]=cnt[i]?sum[i]/cnt[i]:0;
   const {off,adj}=topo;
   for(let pass=0;pass<2;pass++){ const y=new Float32Array(n); for(let i=0;i<n;i++){ let s=x[i],c=1; for(let e=off[i];e<off[i+1];e++){ s+=x[adj[e]]; c++; } y[i]=s/c; } x=y; }
   // Otsu threshold on the redness histogram
   let lo=Infinity,hi=-Infinity; for(let i=0;i<n;i++){ if(x[i]<lo) lo=x[i]; if(x[i]>hi) hi=x[i]; }
-  if(!(hi-lo>0.05)) return null;
+  if(!(hi-lo>4)) return null;
   const NBH=128, hist=new Float64Array(NBH), bw=(hi-lo)/NBH;
   for(let i=0;i<n;i++) hist[Math.min(NBH-1,Math.floor((x[i]-lo)/bw))]++;
   let tot=0,mu=0; for(let b=0;b<NBH;b++){ tot+=hist[b]; mu+=b*hist[b]; } mu/=tot;
@@ -4958,7 +4972,7 @@ function enamelMask(n,topo,colors,remap,V){
   for(let b=0;b<NBH-1;b++){ w0+=hist[b]; s0+=b*hist[b]; const w1=tot-w0; if(w0<1||w1<1) continue;
     const a=s0/w0, c=(mu*tot-s0)/w1, v=w0*w1*(a-c)**2/(tot*tot); if(v>bestV){ bestV=v; bestB=b; m0=a; m1=c; } }
   // the two colours must be clearly apart (separability and a real gap between the class means)
-  if(bestB<0||bestV/var0<0.55||(m1-m0)*bw<0.07) return null;
+  if(bestB<0||bestV/var0<0.55||(m1-m0)*bw<5) return null;
   // cut at the emptiest point of the histogram between the enamel peak and the gum peak
   const hs=movAvg(Array.from(hist),2); let pe=0, pg=bestB+1;
   for(let b=0;b<=bestB;b++) if(hs[b]>hs[pe]) pe=b;
@@ -4967,6 +4981,39 @@ function enamelMask(n,topo,colors,remap,V){
   const th=lo+(vb+0.5)*bw;
   const M=new Uint8Array(n); let teethCount=0; for(let i=0;i<n;i++) if(x[i]<th){ M[i]=1; teethCount++; }
   if(teethCount<n*0.05||teethCount>n*0.8) return null;
+  // The neck: cervical enamel is warmer than the rest of the crown and often redder than the scan-wide cut (pale palate
+  // pulls that cut down), yet it stays clearly less red than the gum right next to the teeth. From the crown, enamel is
+  // followed down over anything below a local cut, set between the crown and that nearby gum, up to 4.5 mm; the sharp rise
+  // into red at the gingival margin stops it. The palate is never reached: the red gum round the teeth encloses it.
+  // (the strict reading M finds the teeth and the gaps between them; the extended one, E, is what the teeth grow over:
+  //  the pale tip of a papilla it may take must not close the gap that divides two teeth)
+  const E=M.slice();
+  { const dist=new Float32Array(n).fill(Infinity), q=[];
+    for(let v=0;v<n;v++) if(M[v]){ for(let e=off[v];e<off[v+1];e++) if(!M[adj[e]]){ dist[v]=0; q.push(v); break; } }
+    const ring=[]; const d2=new Float32Array(n).fill(Infinity); for(const v of q) d2[v]=0;
+    for(let h=0;h<q.length;h++){ const v=q[h]; for(let e=off[v];e<off[v+1];e++){ const u=adj[e]; if(M[u]) continue;
+      const d=d2[v]+Math.hypot(V[3*u]-V[3*v],V[3*u+1]-V[3*v+1],V[3*u+2]-V[3*v+2]); if(d<3&&d<d2[u]){ if(d2[u]===Infinity) ring.push(u); d2[u]=d; q.push(u); } } }
+    if(ring.length>50){
+      // local cut, in 4 mm cells: halfway between the crown's redness at its edge and the gum's next to it (the 70th
+      // percentile of the ring round the crown), so a neck with a pink cast beside very red gum still counts as enamel
+      const CS=4, key=v=>Math.floor(V[3*v]/CS)+','+Math.floor(V[3*v+1]/CS)+','+Math.floor(V[3*v+2]/CS);
+      const cellE=new Map(), cellG=new Map(), push=(m,k,v)=>{ let a=m.get(k); if(!a){ a=[]; m.set(k,a); } a.push(v); };
+      for(let v=0;v<n;v++) if(M[v]&&dist[v]===0) push(cellE,key(v),x[v]);
+      for(const v of ring) push(cellG,key(v),x[v]);
+      const med=(a,q)=>{ a.sort((p,r)=>p-r); return a[Math.floor(q*(a.length-1))]; };
+      const allE=[]; for(const a of cellE.values()) allE.push(...a); const allG=ring.map(v=>x[v]);
+      const gE=med(allE.slice(),0.5), gG=med(allG.slice(),0.7);
+      const cut=new Map();
+      const near=(m,v,glob,q)=>{ const k0=key(v).split(',').map(Number), acc=[];
+        for(let dx=-1;dx<=1;dx++) for(let dy=-1;dy<=1;dy++) for(let dz=-1;dz<=1;dz++){ const a=m.get((k0[0]+dx)+','+(k0[1]+dy)+','+(k0[2]+dz)); if(a) acc.push(...a); }
+        return acc.length>=30?med(acc,q):glob; };
+      const hiAt=v=>{ const k=key(v); let h=cut.get(k); if(h==null){ const e=near(cellE,v,gE,0.5), g=near(cellG,v,gG,0.7); h=e+0.75*(g-e); cut.set(k,h); } return h; };
+      { const grown=[]; const gd=new Float32Array(n).fill(Infinity); const qq=[];
+        for(let v=0;v<n;v++) if(M[v]&&dist[v]===0){ gd[v]=0; qq.push(v); }
+        for(let h=0;h<qq.length;h++){ const v=qq[h]; for(let e=off[v];e<off[v+1];e++){ const u=adj[e]; if(M[u]||x[u]>=Math.max(th,hiAt(u))) continue;
+          const d=gd[v]+Math.hypot(V[3*u]-V[3*v],V[3*u+1]-V[3*v+1],V[3*u+2]-V[3*v+2]); if(d<4.5&&d<gd[u]){ if(gd[u]===Infinity) grown.push(u); gd[u]=d; qq.push(u); } } }
+        for(const v of grown) E[v]=1; } } }
+  const tidy=M=>{
   // tidy: stain in a fissure becomes enamel, specks of pale palate become gum
   const flipSmall=(val,maxSize)=>{ const seen=new Uint8Array(n), stack=[], comp=[];
     for(let s0=0;s0<n;s0++){ if(seen[s0]||M[s0]!==val) continue; comp.length=0; stack.push(s0); seen[s0]=1;
@@ -4994,6 +5041,8 @@ function enamelMask(n,topo,colors,remap,V){
     M.set(cur); }
   flipSmall(0,Math.max(60,Math.round(n*0.004)));
   flipSmall(1,Math.max(60,Math.round(n*0.003)));
+  };
+  tidy(M); tidy(E); M.neck=E;
   return M;
 }
 
@@ -5028,7 +5077,11 @@ function grow(st){
       const kc=-(K[u]+K[v])*0.5/ks, k=lab[v], su=st.S[u];
       // a tooth that spreads past its place along the arch gets dearer with every millimetre (keeps one tooth out of its neighbour's broken or low parts)
       const out=(su<0||k<0)?0:Math.max(0,lo[k]-su,su-hi[k]);
-      const w=len*(1+(kc>0?st.alpha*kc*kc:0))*(1+out)*(1+out);
+      // Without scan colour the gum is grown too. It starts about a millimetre below the gingival margin, while a tooth starts at
+      // its cusps 8-11 mm away: at equal speed the gum crosses the margin and climbs half the crown before the tooth arrives
+      // (crowns came out short at the neck). The gum is grown slower, so the teeth reach the margin first and its crease
+      // stops them; the gum then only fills the surface below.
+      const w=len*(1+(kc>0?st.alpha*kc*kc:0))*(1+out)*(1+out)*(k<0&&!M&&st.neckMode==='gumline'?(st.gumSlow||3):1);
       const nd=d+w; if(nd>=dist[u]) continue;
       if(M&&!M[u]) continue;
       if(bars.length&&blocked(v,u)) continue;
@@ -5054,7 +5107,8 @@ function gumSeeds(st){
     const s=st.S[i];
     if(st.topo.boundary[i]){ out.push(i); continue; }
     if(s<0){ if(st.H[i]<st.top-12) out.push(i); continue; }
-    if(s<st.sStart-2||s>st.sEnd+2||st.H[i]<Eat(st,s)-11||Math.abs(st.D[i])>11) out.push(i);
+    // (14 mm: an upper central incisor is up to 13 mm from its incisal edge to the gum line)
+    if(s<st.sStart-2||s>st.sEnd+2||st.H[i]<Eat(st,s)-(st.neckMode==='gumline'?14:11)||Math.abs(st.D[i])>11) out.push(i);
   }
   return Uint32Array.from(out);
 }
@@ -5175,6 +5229,7 @@ function computeTeeth(st){
 }
 function refresh(st){ st.seeds.sort((a,b)=>a.s-b.s); relabel(st); grow(st); prune(st);
   if(st.mask&&!st.colourRefined){ st.colourRefined=true; if(dullEdges(st)){ grow(st); prune(st); } }
+  if(!globalThis.__weNoNeck&&st.neckMode==='gumline'){ if(!st.mask) refineNecks(st); splitAtContacts(st); smoothNecks(st); }
   fillHoles(st); applyPaint(st); dropEmpty(st); computeTeeth(st); renumber(st); }
 // Tooth numbers from what the scan shows: on each side of the midline, outward, the numbers whose typical crown widths
 // best match the measured widths, with a number skipped (a missing tooth) where there is room for it along the arch.
@@ -5317,7 +5372,7 @@ function fillHoles(st){
 // Gum between teeth is often only a little pinker than enamel, but it is pinker AND darker than the crown next to it.
 // Compare each tooth's lower edges with its own crown colour; edge strips that are clearly pinker and duller are gum.
 function dullEdges(st){
-  const DH=0.045, DL=0.05;
+  const DH=2.0, DL=0.05; // a* units: clearly pinker; and 5 % darker
   const nT=st.seeds.length, lab=st.lab, top=new Float64Array(nT).fill(-Infinity), {off,adj}=st.topo, n=st.n;
   for(let i=0;i<n;i++){ const k=lab[i]; if(k>=0&&st.H[i]>top[k]) top[k]=st.H[i]; }
   const hs=Array.from({length:nT},()=>[]), ls=Array.from({length:nT},()=>[]);
@@ -5343,14 +5398,14 @@ function dullEdges(st){
   let cnt=0; for(let i=0;i<n;i++) if(gone[i]){ st.mask[i]=0; cnt++; }
   return cnt>0;
 }
-// a crown is at most about 10 mm tall and 8 mm from its middle: anything further is soft tissue that was reached by mistake
+// a crown is at most about 13 mm tall and 8 mm from its middle: anything further is soft tissue that was reached by mistake
 function prune(st){
   const nT=st.seeds.length, top=new Float64Array(nT).fill(-Infinity), cx=new Float64Array(nT), cz=new Float64Array(nT), c=new Float64Array(nT), lab=st.lab;
   for(let i=0;i<st.n;i++){ const k=lab[i]; if(k>=0&&st.H[i]>top[k]) top[k]=st.H[i]; }
   for(let i=0;i<st.n;i++){ const k=lab[i]; if(k>=0&&st.H[i]>top[k]-3){ cx[k]+=st.X[i]; cz[k]+=st.Z[i]; c[k]++; } }
   for(let k=0;k<nT;k++) if(c[k]){ cx[k]/=c[k]; cz[k]/=c[k]; }
   for(let i=0;i<st.n;i++){ const k=lab[i]; if(k<0) continue;
-    if(st.H[i]<top[k]-10||Math.hypot(st.X[i]-cx[k],st.Z[i]-cz[k])>8.5) lab[i]=-1; }
+    if(st.H[i]<top[k]-(st.neckMode==='gumline'?13.5:10)||Math.hypot(st.X[i]-cx[k],st.Z[i]-cz[k])>8.5) lab[i]=-1; }
   // a tooth may not run into its neighbour's stretch of the arch beyond its own outline:
   // the outline is the crown's upper part (cusps and marginal ridges) seen from above, plus a margin for the bulge of the crown.
   // Low surface past that, in the neighbour's stretch, is the neighbour's (a broken remnant) or gum.
@@ -5370,6 +5425,346 @@ function prune(st){
     const into=(sd[k-1]&&sd[k].s0!=null&&s0<sd[k].s0)?k-1:(sd[k+1]&&sd[k].s1!=null&&s0>sd[k].s1)?k+1:-1;
     if(into<0) continue;
     if(outside(hulls[k],st.X[i],st.Z[i])>MG) lab[i]=outside(hulls[into],st.X[i],st.Z[i])<=MG+1.5?into:-1; }
+}
+// ---------------- the neck of each tooth: a continuous, rounded gingival margin and clean interproximal divisions ----------------
+// Growing over the surface stops unevenly at the neck (short in places, ragged in others). Here each tooth gets:
+//  1. its gingival margin, the cemento-enamel junction as the scan shows it: round the crown, in 48 directions, the gum line
+//     is found as the crease (the most concave level) just below where the tooth was grown to, or the colour edge;
+//  2. that margin smoothed into one closed, rounded, scalloped curve (a low-order Fourier series round the tooth: the gum line
+//     dips on the buccal and lingual sides and rises between the teeth, under the contacts);
+//  3. a division from each neighbour: the plane through the contact between the two crowns, square to the line joining them.
+// The tooth is then all the surface connected to its crown that lies above its margin and on its side of both divisions.
+const NECK_NA=36, NECK_H=4;
+function circFit(y,w,H,ridge){ // weighted least squares Fourier fit round a circle; returns the fitted values
+  const n=y.length, P=1+2*H, A=Array.from({length:P},()=>new Float64Array(P)), r=new Float64Array(P), f=new Float64Array(P);
+  let sw=0;
+  for(let b=0;b<n;b++){ if(!(w[b]>0)||isNaN(y[b])) continue; sw+=w[b]; const t=(b+0.5)/n*2*Math.PI; f[0]=1;
+    for(let h=1;h<=H;h++){ f[2*h-1]=Math.cos(h*t); f[2*h]=Math.sin(h*t); }
+    for(let i=0;i<P;i++){ r[i]+=w[b]*f[i]*y[b]; for(let j=0;j<P;j++) A[i][j]+=w[b]*f[i]*f[j]; } }
+  if(sw<=0) return null;
+  for(let h=1;h<=H;h++){ const l=ridge*h*h*sw/n; A[2*h-1][2*h-1]+=l; A[2*h][2*h]+=l; }
+  A[0][0]+=1e-9;
+  const M=A.map((row,i)=>[...row,r[i]]);
+  for(let i=0;i<P;i++){ let p=i; for(let k=i+1;k<P;k++) if(Math.abs(M[k][i])>Math.abs(M[p][i])) p=k; [M[i],M[p]]=[M[p],M[i]];
+    if(Math.abs(M[i][i])<1e-12) return null;
+    for(let k=0;k<P;k++) if(k!==i){ const q=M[k][i]/M[i][i]; for(let j=i;j<=P;j++) M[k][j]-=q*M[i][j]; } }
+  const c=M.map((row,i)=>row[P]/row[i]), out=new Float64Array(n);
+  for(let b=0;b<n;b++){ const t=(b+0.5)/n*2*Math.PI; let v=c[0]; for(let h=1;h<=H;h++) v+=c[2*h-1]*Math.cos(h*t)+c[2*h]*Math.sin(h*t); out[b]=v; }
+  return out;
+}
+// robust: refit after setting aside directions that disagree by more than tol (a spill onto the gum, a notch, a bubble)
+function circFitRobust(y,w,H,ridge,tol){
+  let ww=Float64Array.from(w), f=null;
+  for(let it=0;it<5;it++){ f=circFit(y,ww,H,ridge); if(!f) return null; let ch=0;
+    for(let b=0;b<y.length;b++){ if(!(w[b]>0)||isNaN(y[b])) continue; const k=Math.abs(y[b]-f[b])>tol?0.1*w[b]:w[b]; if(k!==ww[b]){ ww[b]=k; ch++; } }
+    if(!ch) break; }
+  return f;
+}
+function interpCirc(a,p){ const n=a.length, i0=Math.floor(p), f=p-i0, i=((i0%n)+n)%n, j=(i+1)%n; return a[i]*(1-f)+a[j]*f; }
+// A tooth in its own axes: o = middle of the crown's top, a = long axis (towards the cusps; incisors are inclined),
+// u = along the arch, v = across it. ax(i) gives [h (along the axis), angle position 0..NA, r (from the axis)].
+function toothShape(st,lab,k,NA){
+  const L=[]; for(let i=0;i<st.n;i++) if(lab[i]===k) L.push(i);
+  if(L.length<60) return null;
+  let topH=-Infinity, lowH=Infinity; for(const i of L){ if(st.H[i]>topH) topH=st.H[i]; if(st.H[i]<lowH) lowH=st.H[i]; }
+  const cen=(f)=>{ let x=0,y=0,z=0,c=0; for(const i of L) if(f(st.H[i])){ x+=st.X[i]; y+=st.H[i]; z+=st.Z[i]; c++; } return c?[x/c,y/c,z/c]:null; };
+  // the axis from the crown's upper part only (surface that ran on over the gum would tip it)
+  const o=cen(h=>h>topH-3), band=L.reduce((c,i)=>c+(st.H[i]<topH-4.5&&st.H[i]>topH-6.5?1:0),0), lo=band>=20?cen(h=>h<topH-4.5&&h>topH-6.5):cen(h=>h<lowH+Math.min(2.5,0.35*(topH-lowH)));
+  if(!o) return null;
+  let a=[0,1,0];
+  if(lo&&o[1]-lo[1]>2.5){ const d=[o[0]-lo[0],o[1]-lo[1],o[2]-lo[2]], l=Math.hypot(...d); if(l>1e-6){ const c=[d[0]/l,d[1]/l,d[2]/l];
+      // no more than 30° from the jaw's biting direction (a crown that is only partly found can point anywhere)
+      const cosv=c[1]; if(cosv>Math.cos(30*Math.PI/180)) a=c; else { const hx=Math.hypot(c[0],c[2])||1, t=Math.tan(30*Math.PI/180); const q=[c[0]/hx*t,1,c[2]/hx*t], ql=Math.hypot(...q); a=[q[0]/ql,q[1]/ql,q[2]/ql]; } } }
+  const s=[]; for(const i of L) if(st.S[i]>=0) s.push(st.S[i]); s.sort((x,y)=>x-y);
+  const sm=s.length?s[s.length>>1]:null, cv=sm!=null?curveAt(st,sm):{tx:1,tz:0};
+  let u=[cv.tx,0,cv.tz]; const ud=u[0]*a[0]+u[2]*a[2]; u=[u[0]-a[0]*ud,u[1]-a[1]*ud,u[2]-a[2]*ud]; const ul=Math.hypot(...u)||1; u=u.map(x=>x/ul);
+  const v=[a[1]*u[2]-a[2]*u[1],a[2]*u[0]-a[0]*u[2],a[0]*u[1]-a[1]*u[0]];
+  const ax=i=>{ const d0=st.X[i]-o[0], d1=st.H[i]-o[1], d2=st.Z[i]-o[2], h=d0*a[0]+d1*a[1]+d2*a[2], x=d0*u[0]+d1*u[1]+d2*u[2], z=d0*v[0]+d1*v[1]+d2*v[2];
+    const t=Math.atan2(z,x); return [h,(t<0?t+2*Math.PI:t)/(2*Math.PI)*NA-0.5,Math.hypot(x,z)]; };
+  let top=-Infinity; for(const i of L){ const h=ax(i)[0]; if(h>top) top=h; }
+  return {k,L,o,a,u,v,ax,top,cx:o[0],cz:o[2],s0:s.length?s[Math.floor(0.02*(s.length-1))]:null,s1:s.length?s[Math.floor(0.98*(s.length-1))]:null};
+}
+// The margin (height along the tooth's axis) in each direction round it: where the tooth reaches, snapped to the gum crease
+// within 2.5 mm below and 1 mm above, then smoothed into one rounded closed curve.
+function marginOf(st,T,lab,search,dirW){
+  const NA=NECK_NA, hs=Array.from({length:NA},()=>[]), rMax=new Float64Array(NA);
+  const bin=p=>{ const b=Math.round(p); return ((b%NA)+NA)%NA; };
+  for(const i of T.L){ const [h,p,r]=T.ax(i), b=bin(p); hs[b].push(h); if(r>rMax[b]) rMax[b]=r; }
+  const m0=new Float64Array(NA).fill(NaN);
+  for(let b=0;b<NA;b++){ const h=hs[b]; if(h.length<3) continue; h.sort((x,y)=>x-y); m0[b]=h[Math.min(h.length-1,Math.floor(0.05*h.length))]; }
+  const y=Float64Array.from(m0), w=new Float64Array(NA); for(let b=0;b<NA;b++) w[b]=isNaN(m0[b])?0:(dirW?dirW[b]:1);
+  if(search){
+    // The gum line in each direction, from the way the surface faces: on the crown just above it the surface tapers in
+    // towards the neck (it faces away from the cusps); past it the gum bulges out and faces back towards the cusps.
+    // Going down the outer wall from just below the cusps to 1 mm below where the tooth ends, the gum line is where the
+    // surface turns from facing away to facing the cusps (and stays turned). A tooth that ran on over the gum is brought
+    // back to it, one that stopped short is taken down to it.
+    const Q=0.25, rows=Array.from({length:NA},()=>new Map()), sLo=T.s0!=null?T.s0-4:-Infinity, sHi=T.s1!=null?T.s1+4:Infinity;
+    const N=st.topo.N, f=st.frame, A=T.a;
+    // the tooth's axis in the scan's own coordinates (normals are in those)
+    const aw=[f.ex[0]*A[0]+f.ey[0]*A[1]+f.ez[0]*A[2], f.ex[1]*A[0]+f.ey[1]*A[1]+f.ez[1]*A[2], f.ex[2]*A[0]+f.ey[2]*A[1]+f.ez[2]*A[2]];
+    for(let i=0;i<st.n;i++){ const l=lab[i]; if(l>=0&&l!==T.k) continue; if(st.S[i]>=0&&(st.S[i]<sLo||st.S[i]>sHi)) continue;
+      if(Math.abs(st.H[i]-T.o[1])>16) continue; const [h,p,r]=T.ax(i); if(r>10) continue; const b=bin(p); if(isNaN(m0[b])) continue;
+      if(h<Math.max(T.top-14,m0[b]-1)||h>T.top-1.5) continue;
+      const q=Math.round(h/Q); let e=rows[b].get(q); if(!e){ e=[]; rows[b].set(q,e); } e.push(r,N[3*i]*aw[0]+N[3*i+1]*aw[1]+N[3*i+2]*aw[2]); }
+    for(let b=0;b<NA;b++){ if(!rows[b].size) continue;
+      // the outer wall at each level (within 1.2 mm of the outermost point), how much it faces the cusps
+      const lv=new Map();
+      for(const [q,e] of rows[b]){ let rm=0; for(let j=0;j<e.length;j+=2) if(e[j]>rm) rm=e[j]; let s=0,c=0; for(let j=0;j<e.length;j+=2) if(e[j]>rm-1.2){ s+=e[j+1]; c++; } lv.set(q,[s,c]); }
+      const qs=[...lv.keys()].sort((p,q)=>q-p), fv=new Map();
+      for(const q of qs){ let s=0,c=0; for(let d=-1;d<=1;d++){ const e=lv.get(q+d); if(e){ s+=e[0]; c+=e[1]; } } if(c>=2) fv.set(q,s/c); }
+      // the wall: the least it faces the cusps going down (upright or tapering in); the gum: clearly more than that, and staying so
+      let wall=Infinity, pick=null;
+      for(let j=0;j<qs.length;j++){ const q=qs[j], v=fv.get(q); if(v==null) continue;
+        if(v<wall) wall=v;
+        if(wall<0.28&&v>Math.max(0.38,wall+0.3)){ const nx=fv.get(q-1), nn=fv.get(q-2); if((nx==null||nx>wall+0.22)&&(nn==null||nn>wall+0.15)){ pick=q; break; } } }
+      if(pick!=null){ const hq=(pick+0.5)*Q; y[b]=st.mask?Math.max(hq,m0[b]-1):hq; } }
+  }
+  const fit=circFitRobust(y,w,NECK_H,0.03,0.9); if(!fit) return null;
+  for(let b=0;b<NA;b++) fit[b]=Math.min(T.top-2.2,Math.max(T.top-13.5,fit[b]));
+  for(let b=0;b<NA;b++) if(!rMax[b]){ let r=0; for(let d=1;d<NA/2&&!r;d++) r=Math.max(rMax[(b+d)%NA],rMax[(b-d+NA)%NA]); rMax[b]=r; }
+  return {m:fit,rMax,m0};
+}
+function refineNecks(st){
+  if(!st.topo||st.source==='cbct'||!st.seeds||st.seeds.length<1) return;
+  const lab=st.lab, nT=st.seeds.length, NA=NECK_NA;
+  const outlined=new Set(); if(st.outlines) for(const [id] of st.outlines){ const k=st.seeds.findIndex(o=>o.id===id); if(k>=0) outlined.add(k); }
+  const T=[]; for(let k=0;k<nT;k++) T.push(toothShape(st,lab,k,NA));
+  // the division between neighbours: square to the line joining the two crowns, through their contact
+  const {off,adj}=st.topo, planes=new Array(Math.max(0,nT-1)).fill(null);
+  for(let k=0;k<nT-1;k++){ const A=T[k], B=T[k+1]; if(!A||!B) continue;
+    let nx=B.cx-A.cx, nz=B.cz-A.cz; const l=Math.hypot(nx,nz); if(l<1) continue; nx/=l; nz/=l;
+    const bd=[]; for(const i of A.L) for(let e=off[i];e<off[i+1];e++) if(lab[adj[e]]===k+1){ bd.push(st.X[i]*nx+st.Z[i]*nz); break; }
+    let o;
+    if(bd.length>=8){ bd.sort((p,q)=>p-q); o=bd[bd.length>>1]; }
+    else { let ea=-Infinity, eb=Infinity; for(const i of A.L) if(st.H[i]>A.o[1]-3){ const p=st.X[i]*nx+st.Z[i]*nz; if(p>ea) ea=p; }
+      for(const i of B.L) if(st.H[i]>B.o[1]-3){ const p=st.X[i]*nx+st.Z[i]*nz; if(p<eb) eb=p; } o=(ea+eb)/2; }
+    planes[k]={nx,nz,o}; }
+  const best=new Int16Array(st.n).fill(-1), score=new Float32Array(st.n).fill(-Infinity);
+  st.necks=new Array(nT).fill(null);
+  for(let k=0;k<nT;k++){ const t=T[k]; if(!t||outlined.has(k)) continue;
+    // directions facing a neighbour count less: the gum line there runs under the contact
+    const dirW=new Float64Array(NA).fill(1);
+    for(const nb of [T[k-1],T[k+1]]){ if(!nb) continue; const d=[nb.o[0]-t.o[0],nb.o[1]-t.o[1],nb.o[2]-t.o[2]];
+      const x=d[0]*t.u[0]+d[1]*t.u[1]+d[2]*t.u[2], z=d[0]*t.v[0]+d[1]*t.v[1]+d[2]*t.v[2], an=Math.atan2(z,x), pa=(an<0?an+2*Math.PI:an)/(2*Math.PI)*NA-0.5;
+      for(let b=0;b<NA;b++){ let dd=Math.abs(b-pa); dd=Math.min(dd,NA-dd); if(dd<NA*0.08) dirW[b]=0.3; } }
+    const M=marginOf(st,t,lab,!globalThis.__neckNoSearch,dirW); if(!M) continue;
+    st.necks[k]=M;
+    const pl=planes[k-1], pr=planes[k], sLo=t.s0!=null?t.s0-4:-Infinity, sHi=t.s1!=null?t.s1+4:Infinity;
+    for(let i=0;i<st.n;i++){ const l=lab[i];
+      if(l!==k){ if(st.S[i]<0||st.S[i]<sLo||st.S[i]>sHi) continue; if(Math.abs(st.H[i]-t.o[1])>14) continue; }
+      const [h,p,r]=t.ax(i); if(r>9.5||h>t.top+0.6) continue;
+      // with scan colour, enamel the tooth already has is kept unless it is well below the smoothed gum line
+      if(h<interpCirc(M.m,p)-(st.mask&&l===k?0.8:0.12)) continue;
+      if(l!==k&&r>interpCirc(M.rMax,p)+0.9) continue;
+      // which side of the divisions (mm inside: positive)
+      let sc=6; if(pl) sc=Math.min(sc,st.X[i]*pl.nx+st.Z[i]*pl.nz-pl.o); if(pr) sc=Math.min(sc,pr.o-(st.X[i]*pr.nx+st.Z[i]*pr.nz));
+      if(sc<-0.1) continue;
+      if(l>=0&&l!==k&&sc<0.2) continue; // a neighbour keeps what is on its own side
+      if(sc>score[i]){ score[i]=sc; best[i]=k; } }
+  }
+  // each tooth: the surface it claims that is connected to its crown
+  const next=Int16Array.from(lab);
+  for(let k=0;k<nT;k++){ const t=T[k]; if(!t||!st.necks[k]) continue;
+    const reach=new Uint8Array(st.n), q=[];
+    for(const i of t.L) if(st.H[i]>t.o[1]-2&&best[i]===k){ reach[i]=1; q.push(i); }
+    for(let h=0;h<q.length;h++){ const v=q[h]; for(let e=off[v];e<off[v+1];e++){ const u=adj[e]; if(!reach[u]&&best[u]===k){ reach[u]=1; q.push(u); } } }
+    // the fit went wrong for this tooth (it would lose most of its crown): keep it as grown
+    let crown=0, kept=0; for(const i of t.L) if(st.H[i]>t.o[1]-4){ crown++; if(reach[i]) kept++; }
+    if(kept<0.7*crown||q.length<0.3*t.L.length){ st.necks[k]=null; if(globalThis.__neckLog) globalThis.__neckLog.push([st.labels[k],'kept as grown',kept,crown,q.length,t.L.length]); continue; }
+    for(const i of t.L) if(!reach[i]&&next[i]===k) next[i]=-1;
+    for(const i of q) next[i]=k; }
+  st.lab.set(next);
+}
+// The gum line of each tooth as a closed curve on the surface, in case coordinates (for drawing).
+function marginCurves(st){
+  if(!st.lab||!st.topo) return [];
+  const out=[], NA=72;
+  for(let k=0;k<st.seeds.length;k++){ const t=toothShape(st,st.lab,k,NA); if(!t) continue;
+    const lo=new Float64Array(NA).fill(NaN), rr=new Float64Array(NA).fill(NaN), bins=Array.from({length:NA},()=>[]);
+    for(const i of t.L){ const [h,p,r]=t.ax(i), b=((Math.round(p)%NA)+NA)%NA; bins[b].push([h,r]); }
+    for(let b=0;b<NA;b++){ const L=bins[b]; if(L.length<2) continue; L.sort((x,y)=>x[0]-y[0]); const e=L[Math.min(L.length-1,Math.floor(0.05*L.length))]; lo[b]=e[0]; rr[b]=e[1]; }
+    const w=Array.from(lo,v=>isNaN(v)?0:1); if(w.reduce((x,y)=>x+y,0)<NA*0.4) continue;
+    const mh=circFitRobust(lo,w,4,0.02,0.7), mr=circFitRobust(rr,w,4,0.02,0.7); if(!mh||!mr) continue;
+    const pts=[], N=st.topo.N, V=st.V;
+    for(let b=0;b<NA;b++){ const th=(b+0.5)/NA*2*Math.PI, c=Math.cos(th), s2=Math.sin(th), r=Math.max(0.5,mr[b]), h=mh[b];
+      const P=[t.o[0]+t.a[0]*h+(t.u[0]*c+t.v[0]*s2)*r, t.o[1]+t.a[1]*h+(t.u[1]*c+t.v[1]*s2)*r, t.o[2]+t.a[2]*h+(t.u[2]*c+t.v[2]*s2)*r];
+      const v=nearestVertex(st,P); if(v<0) continue;
+      // a point that snapped to other surface (the gum below, the far side of a thin crown) is left out
+      if(Math.hypot(st.X[v]-P[0],st.H[v]-P[1],st.Z[v]-P[2])>0.9) continue;
+      pts.push([V[3*v]+N[3*v]*0.07,V[3*v+1]+N[3*v+1]*0.07,V[3*v+2]+N[3*v+2]*0.07]); } // welded vertices and normals are in the scan's own coordinates
+    if(pts.length<NA*0.6) continue;
+    let sm=pts; for(let pass=0;pass<3;pass++) sm=sm.map((p,i)=>{ const a=sm[(i-1+sm.length)%sm.length], c=sm[(i+1)%sm.length]; return [0.25*a[0]+0.5*p[0]+0.25*c[0],0.25*a[1]+0.5*p[1]+0.25*c[1],0.25*a[2]+0.5*p[2]+0.25*c[2]]; });
+    out.push({k,fdi:st.labels[k],pts:sm}); }
+  return out;
+}
+// ---------------- smoothing each tooth's outline on the surface (axis-free) ----------------
+// Geodesic distance over the surface from a set of sources, through allowed vertices, up to R mm.
+function geoFrom(st,isSource,canPass,R){
+  const n=st.n, V=st.V, {off,adj}=st.topo, d=new Float32Array(n).fill(Infinity);
+  const hv=new Int32Array(n*4), hk=new Float32Array(n*4); let hn=0;
+  const push=(v,k)=>{ let i=hn++; hv[i]=v; hk[i]=k; while(i>0){ const p=(i-1)>>1; if(hk[p]<=hk[i]) break; [hv[p],hv[i]]=[hv[i],hv[p]]; [hk[p],hk[i]]=[hk[i],hk[p]]; i=p; } };
+  const pop=()=>{ const v=hv[0], k=hk[0]; hn--; if(hn>0){ hv[0]=hv[hn]; hk[0]=hk[hn]; let i=0; for(;;){ const l=2*i+1, r=l+1; let m=i; if(l<hn&&hk[l]<hk[m]) m=l; if(r<hn&&hk[r]<hk[m]) m=r; if(m===i) break; [hv[m],hv[i]]=[hv[i],hv[m]]; [hk[m],hk[i]]=[hk[i],hk[m]]; i=m; } } return [v,k]; };
+  for(let i=0;i<n;i++) if(isSource(i)){ d[i]=0; push(i,0); }
+  while(hn){ const [v,k]=pop(); if(k>d[v]) continue;
+    for(let e=off[v];e<off[v+1];e++){ const u=adj[e]; if(!canPass(u)) continue;
+      const nk=k+Math.hypot(V[3*u]-V[3*v],V[3*u+1]-V[3*v+1],V[3*u+2]-V[3*v+2]); if(nk<d[u]&&nk<=R){ d[u]=nk; if(hn<hv.length) push(u,nk); } } }
+  return d;
+}
+// Closing (fills notches of gum-tinted enamel at the neck, up to 2 mm wide) then opening (trims slivers of pale gum that
+// reach down from a tooth, up to 1.6 mm wide). Only the border with the gum is smoothed: the borders between neighbouring teeth stay.
+function smoothNecks(st,rc=1.0,ro=0.8){
+  if(!st.topo||!st.seeds||!st.seeds.length) return;
+  const n=st.n, lab=st.lab, {off,adj}=st.topo, isOutlined=new Set();
+  if(st.outlines) for(const [id] of st.outlines){ const k=st.seeds.findIndex(o=>o.id===id); if(k>=0) isOutlined.add(k); }
+  const lock=i=>isOutlined.has(lab[i]);
+  // 1. closing, dilation: each tooth spreads over unlabelled surface up to rc; the nearest tooth takes each point
+  const owner=new Int16Array(n).fill(-1), d1=new Float32Array(n).fill(Infinity);
+  { const V=st.V, hv=[], push=(v,k,o)=>hv.push([k,v,o]);
+    // simple bucketed Dijkstra (radius is small)
+    for(let i=0;i<n;i++) if(lab[i]>=0&&!lock(i)) for(let e=off[i];e<off[i+1];e++) if(lab[adj[e]]<0){ d1[i]=0; owner[i]=lab[i]; hv.push([0,i,lab[i]]); break; }
+    hv.sort((a,b)=>a[0]-b[0]); let q=hv, h=0;
+    const heap=[]; const hp=(x)=>{ heap.push(x); let i=heap.length-1; while(i>0){ const p=(i-1)>>1; if(heap[p][0]<=heap[i][0]) break; [heap[p],heap[i]]=[heap[i],heap[p]]; i=p; } };
+    const hpop=()=>{ const t=heap[0], l=heap.pop(); if(heap.length){ heap[0]=l; let i=0; for(;;){ const a=2*i+1,b=a+1; let m=i; if(a<heap.length&&heap[a][0]<heap[m][0]) m=a; if(b<heap.length&&heap[b][0]<heap[m][0]) m=b; if(m===i) break; [heap[m],heap[i]]=[heap[i],heap[m]]; i=m; } } return t; };
+    for(const x of q) hp(x);
+    while(heap.length){ const [k,v,o]=hpop(); if(k>d1[v]) continue;
+      for(let e=off[v];e<off[v+1];e++){ const u=adj[e]; if(lab[u]>=0) continue;
+        const nk=k+Math.hypot(V[3*u]-V[3*v],V[3*u+1]-V[3*v+1],V[3*u+2]-V[3*v+2]); if(nk<d1[u]&&nk<=rc){ d1[u]=nk; owner[u]=o; hp([nk,u,o]); } } } }
+  const lab1=Int16Array.from(lab); for(let i=0;i<n;i++) if(lab[i]<0&&d1[i]<=rc) lab1[i]=owner[i];
+  // closing, erosion: what was added stays only if it is more than rc from the gum (it filled a notch)
+  const dBg=geoFrom(st,i=>lab1[i]<0,i=>lab1[i]>=0,rc+0.05);
+  const lab2=Int16Array.from(lab); for(let i=0;i<n;i++) if(lab[i]<0&&lab1[i]>=0&&dBg[i]>rc) lab2[i]=lab1[i];
+  // 2. opening, erosion: tooth surface within ro of the gum...
+  const dIn=geoFrom(st,i=>lab2[i]<0,i=>lab2[i]>=0,ro+0.05);
+  const core=Int16Array.from(lab2); for(let i=0;i<n;i++) if(lab2[i]>=0&&dIn[i]<=ro&&!isOutlined.has(lab2[i])) core[i]=-1;
+  // ...comes back where it is within ro of the tooth's core (so only slivers narrower than 2*ro are lost)
+  const back=new Float32Array(n).fill(Infinity);
+  for(let k of new Set(Array.from(lab2).filter(x=>x>=0))){
+    const d=geoFrom(st,i=>core[i]===k,i=>lab2[i]===k,ro+0.05);
+    for(let i=0;i<n;i++) if(lab2[i]===k&&core[i]<0&&d[i]<=ro+0.02) back[i]=0; }
+  for(let i=0;i<n;i++){ if(lab2[i]>=0&&core[i]<0&&back[i]!==0&&!isOutlined.has(lab2[i])) lab2[i]=-1; }
+  // each tooth keeps only its main piece (a stray island left on the gum goes)
+  const seen=new Uint8Array(n);
+  for(let k=0;k<st.seeds.length;k++){ const comps=[];
+    for(let s0=0;s0<n;s0++){ if(seen[s0]||lab2[s0]!==k) continue; const c=[s0]; seen[s0]=1;
+      for(let h=0;h<c.length;h++){ const v=c[h]; for(let e=off[v];e<off[v+1];e++){ const u=adj[e]; if(!seen[u]&&lab2[u]===k){ seen[u]=1; c.push(u); } } } comps.push(c); }
+    comps.sort((a,b)=>b.length-a.length); for(let j=1;j<comps.length;j++) if(comps[j].length<0.2*comps[0].length) for(const v of comps[j]) lab2[v]=-1; }
+  st.lab.set(lab2);
+}
+// Each tooth's outline: traced across the scan's triangles where the tooth meets the gum or a neighbour, as closed
+// lines, smoothed; the longest is the tooth's outline (gingival margin and contacts in one continuous line).
+function outlineCurves(st,withLocal){
+  const out=[]; if(!st.lab||!st.T) return out;
+  const T=st.T, V=st.V, N=st.topo.N, lab=st.lab, nT=st.seeds.length;
+  for(let k=0;k<nT;k++){
+    const pts=new Map(), nb=new Map(); // edge key -> point index; adjacency
+    const P=[], PL=[], key=(a,b)=>a<b?a*4194304+b:b*4194304+a;
+    const at=(a,b)=>{ const kk=key(a,b); let i=pts.get(kk); if(i==null){ i=P.length; pts.set(kk,i);
+      P.push([(V[3*a]+V[3*b])/2+(N[3*a]+N[3*b])*0.04,(V[3*a+1]+V[3*b+1])/2+(N[3*a+1]+N[3*b+1])*0.04,(V[3*a+2]+V[3*b+2])/2+(N[3*a+2]+N[3*b+2])*0.04]);
+      PL.push([(st.X[a]+st.X[b])/2,(st.H[a]+st.H[b])/2,(st.Z[a]+st.Z[b])/2]); } return i; };
+    const link=(i,j)=>{ if(!nb.has(i)) nb.set(i,[]); if(!nb.has(j)) nb.set(j,[]); nb.get(i).push(j); nb.get(j).push(i); };
+    for(let t=0;t<T.length;t+=3){ const a=T[t],b=T[t+1],c=T[t+2], ia=lab[a]===k, ib=lab[b]===k, ic=lab[c]===k;
+      if(ia===ib&&ib===ic) continue;
+      const e=[]; if(ia!==ib) e.push(at(a,b)); if(ib!==ic) e.push(at(b,c)); if(ic!==ia) e.push(at(c,a)); if(e.length===2) link(e[0],e[1]); }
+    // chain into loops
+    const used=new Set(), loops=[];
+    for(const s of nb.keys()){ if(used.has(s)) continue; const loop=[s]; used.add(s); let prev=-1, cur=s;
+      for(;;){ const ns=nb.get(cur)||[]; let nx=-1; for(const x of ns) if(x!==prev&&!used.has(x)){ nx=x; break; } if(nx<0) break; loop.push(nx); used.add(nx); prev=cur; cur=nx; }
+      loops.push(loop); }
+    if(!loops.length) continue;
+    loops.sort((a,b)=>b.length-a.length); const L=loops[0]; if(L.length<20) continue;
+    let pts3=L.map(i=>P[i]), loc=withLocal?L.map(i=>PL[i]):null;
+    const sm3=A=>A.map((p,i)=>{ const a=A[(i-1+A.length)%A.length], c=A[(i+1)%A.length]; return [0.25*a[0]+0.5*p[0]+0.25*c[0],0.25*a[1]+0.5*p[1]+0.25*c[1],0.25*a[2]+0.5*p[2]+0.25*c[2]]; });
+    if(loc) for(let it=0;it<24;it++) loc=sm3(loc);
+    // smooth along the line (keeps it on the surface to within a few hundredths of a mm at this scale)
+    for(let it=0;it<24;it++) pts3=pts3.map((p,i)=>{ const a=pts3[(i-1+pts3.length)%pts3.length], c=pts3[(i+1)%pts3.length]; return [0.25*a[0]+0.5*p[0]+0.25*c[0],0.25*a[1]+0.5*p[1]+0.25*c[1],0.25*a[2]+0.5*p[2]+0.25*c[2]]; });
+    // thin it to every other point for drawing
+    const step=Math.max(1,Math.floor(pts3.length/240)); out.push({k,fdi:st.labels[k],pts:pts3.filter((_,i)=>i%step===0),loc}); }
+  return out;
+}
+// ---------------- the division between neighbouring teeth: the plane through their contact ----------------
+// Near the cusps the border between two crowns is reliable; at the neck one tooth can run round the papilla into the
+// other's cervical third. For each pair, the plane is fitted to the upper part of their shared border (it passes through
+// the contact) and turned square to the line joining the two crowns; surface of either tooth that lies more than
+// 0.3 mm on the other's side of it, below the contact, goes to the other tooth (when it touches that tooth).
+function splitAtContacts(st){
+  if(!st.topo||!st.seeds||st.seeds.length<2) return;
+  const n=st.n, lab=st.lab, {off,adj}=st.topo, nT=st.seeds.length, X=st.X, H=st.H, Z=st.Z;
+  const top=new Float64Array(nT).fill(-Infinity), cx=new Float64Array(nT), cz=new Float64Array(nT), cc=new Float64Array(nT);
+  for(let i=0;i<n;i++){ const k=lab[i]; if(k>=0&&H[i]>top[k]) top[k]=H[i]; }
+  for(let i=0;i<n;i++){ const k=lab[i]; if(k>=0&&H[i]>top[k]-3){ cx[k]+=X[i]; cz[k]+=Z[i]; cc[k]++; } }
+  for(let k=0;k<nT;k++) if(cc[k]){ cx[k]/=cc[k]; cz[k]/=cc[k]; }
+  const outlined=new Set(); if(st.outlines) for(const [id] of st.outlines){ const k=st.seeds.findIndex(o=>o.id===id); if(k>=0) outlined.add(k); }
+  let moved=0;
+  for(let k=0;k<nT-1;k++){ const j=k+1; if(!cc[k]||!cc[j]||outlined.has(k)||outlined.has(j)) continue;
+    let nx=cx[j]-cx[k], nz=cz[j]-cz[k]; const l=Math.hypot(nx,nz); if(l<2||l>16) continue; nx/=l; nz/=l;
+    // the shared border, upper part (within 4.5 mm of the lower of the two tops)
+    const lim=Math.min(top[k],top[j])-4.5, bd=[];
+    for(let i=0;i<n;i++){ if(lab[i]!==k||H[i]<lim) continue; for(let e=off[i];e<off[i+1];e++) if(lab[adj[e]]===j){ bd.push(i); break; } }
+    if(bd.length<8) continue;
+    // the contact: the border's highest-density part; the plane: through the border's middle, square to the crowns' line
+    // (tilted towards the border's own direction across the arch, so a rotated tooth keeps a slanted division)
+    let mx=0,mz=0; for(const i of bd){ mx+=X[i]; mz+=Z[i]; } mx/=bd.length; mz/=bd.length;
+    let sxx=0,sxz=0,szz=0; for(const i of bd){ const a=X[i]-mx, b=Z[i]-mz; sxx+=a*a; sxz+=a*b; szz+=b*b; }
+    // the border's main direction seen from above; the plane's normal is square to it
+    const ang=0.5*Math.atan2(2*sxz,sxx-szz), dx=Math.cos(ang), dz=Math.sin(ang);
+    let px=-dz, pz=dx; if(px*nx+pz*nz<0){ px=-px; pz=-pz; }
+    // keep it within 35° of the crowns' line (a short or bent border can point anywhere)
+    const c=px*nx+pz*nz; if(c<Math.cos(35*Math.PI/180)){ px=nx; pz=nz; }
+    const o=mx*px+mz*pz, sd=i=>X[i]*px+Z[i]*pz-o;   // < 0: tooth k's side, > 0: tooth j's side
+    const lowK=Math.min(top[k],top[j])-2;
+    // swap what is clearly on the other side, below the contact, and touching that tooth (repeated: it runs down the neck)
+    for(let pass=0;pass<40;pass++){ let ch=0;
+      for(let i=0;i<n;i++){ const l0=lab[i]; if((l0!==k&&l0!==j)||H[i]>lowK) continue;
+        const d=sd(i), to=(l0===k&&d>0.3)?j:(l0===j&&d<-0.3)?k:-1; if(to<0) continue;
+        if(Math.hypot(X[i]-(l0===k?cx[j]:cx[k]),Z[i]-(l0===k?cz[j]:cz[k]))>9) continue;
+        let touch=false; for(let e=off[i];e<off[i+1];e++) if(lab[adj[e]]===to){ touch=true; break; }
+        if(touch){ lab[i]=to; ch++; } }
+      moved+=ch; if(!ch) break; }
+  }
+  return moved;
+}
+// ---------------- gingival zenith ----------------
+// The most apical point of the gingival margin's scallop on the labial (buccal) side, measured along the crown's long axis
+// (Chu et al. 2009). The axis runs from the middle of the tooth's traced outline to the middle of its incisal edge or cusp
+// tips. Reported: its position mesial or distal of the crown's vertical bisected midline (VBM, the middle of the crown's
+// mesiodistal extent), the clinical crown length (incisal edge or cusp tip to zenith, along the axis), and for the upper
+// lateral incisors the gingival zenith level (GZL): how far its zenith lies from the line joining the zeniths of the
+// central incisor and canine beside it (coronal +).
+function zeniths(st){
+  const out=[]; if(!st.lab||!st.T) return out;
+  const loops=outlineCurves(st,true);
+  // the midline along the arch: between the two central incisors
+  let sMid=null; { const a=st.seeds.findIndex((_,k)=>st.labels[k]%10===1); if(a>=0){ const ks=st.seeds.map((_,k)=>k).filter(k=>st.labels[k]%10===1); if(ks.length===2) sMid=(st.seeds[ks[0]].s+st.seeds[ks[1]].s)/2; } }
+  for(const L of loops){ const k=L.k, P=L.loc; if(!P||P.length<20) continue;
+    let top=-Infinity; for(let i=0;i<st.n;i++) if(st.lab[i]===k&&st.H[i]>top) top=st.H[i];
+    let tx=0,th=0,tz=0,tc=0; for(let i=0;i<st.n;i++) if(st.lab[i]===k&&st.H[i]>top-2){ tx+=st.X[i]; th+=st.H[i]; tz+=st.Z[i]; tc++; }
+    if(!tc) continue; const T=[tx/tc,th/tc,tz/tc];
+    const Cc=[0,0,0]; for(const p of P){ Cc[0]+=p[0]; Cc[1]+=p[1]; Cc[2]+=p[2]; } Cc[0]/=P.length; Cc[1]/=P.length; Cc[2]/=P.length;
+    let a=[T[0]-Cc[0],T[1]-Cc[1],T[2]-Cc[2]]; const al=Math.hypot(...a); if(al<2) continue; a=a.map(v=>v/al);
+    // labial: away from the middle of the arch; along: the arch's direction at the tooth (increasing s)
+    const cv=curveAt(st,st.seeds[k].s);
+    let b=[Cc[0]-st.cx,0,Cc[2]-st.cz]; { const d=b[0]*a[0]+b[1]*a[1]+b[2]*a[2]; b=[b[0]-a[0]*d,b[1]-a[1]*d,b[2]-a[2]*d]; const l=Math.hypot(...b)||1; b=b.map(v=>v/l); }
+    let t=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]; if(t[0]*cv.tx+t[2]*cv.tz<0) t=t.map(v=>-v);
+    const dot=(p,q)=>p[0]*q[0]+p[1]*q[1]+p[2]*q[2], rel=p=>[p[0]-Cc[0],p[1]-Cc[1],p[2]-Cc[2]];
+    let bmax=0, tmin=Infinity, tmax=-Infinity; for(const p of P){ const v=rel(p); bmax=Math.max(bmax,dot(v,b)); const u=dot(v,t); tmin=Math.min(tmin,u); tmax=Math.max(tmax,u); }
+    // the labial part of the outline, away from the contacts (the middle 80 % of the crown's width)
+    const lab=P.filter(p=>{ const v=rel(p), u=dot(v,t); return dot(v,b)>0.35*bmax&&u>tmin+0.1*(tmax-tmin)&&u<tmax-0.1*(tmax-tmin); });
+    if(lab.length<5) continue;
+    let best=-Infinity; for(const p of lab) best=Math.max(best,-dot(rel(p),a));
+    const near=lab.filter(p=>-dot(rel(p),a)>best-0.12); const Z=[0,0,0]; for(const p of near){ Z[0]+=p[0]; Z[1]+=p[1]; Z[2]+=p[2]; } Z[0]/=near.length; Z[1]/=near.length; Z[2]/=near.length;
+    const vbm=(tmin+tmax)/2, off=dot(rel(Z),t)-vbm;
+    // distal is away from the midline along the arch
+    const ds=sMid==null?1:Math.sign(st.seeds[k].s-sMid)||1;
+    let tipA=-Infinity; for(let i=0;i<st.n;i++) if(st.lab[i]===k){ const v=dot([st.X[i]-Cc[0],st.H[i]-Cc[1],st.Z[i]-Cc[2]],a); if(v>tipA) tipA=v; }
+    out.push({k,fdi:st.labels[k],loc:Z,p:toCase(st.frame,Z),distal:+(off*ds).toFixed(2),crown:+(tipA-dot(rel(Z),a)).toFixed(2),axis:a});
+  }
+  // GZL of the upper lateral incisors
+  if(st.jaw==='upper') for(const z of out){ if(z.fdi%10!==2) continue; const q=Math.floor(z.fdi/10), c1=out.find(o=>o.fdi===q*10+1), c3=out.find(o=>o.fdi===q*10+3); if(!c1||!c3) continue;
+    const A=c1.loc, B=c3.loc, d=[B[0]-A[0],B[1]-A[1],B[2]-A[2]], dl=Math.hypot(...d)||1, u=d.map(v=>v/dl);
+    const w=[z.loc[0]-A[0],z.loc[1]-A[1],z.loc[2]-A[2]], pr=w[0]*u[0]+w[1]*u[1]+w[2]*u[2], perp=[w[0]-u[0]*pr,w[1]-u[1]*pr,w[2]-u[2]*pr];
+    z.gzl=+(perp[0]*z.axis[0]+perp[1]*z.axis[1]+perp[2]*z.axis[2]).toFixed(2); }
+  return out;
 }
 function convexHull(P){
   if(P.length<3) return P.slice();
@@ -5983,7 +6378,7 @@ function toothLandmark(st,k){
   return best>=0?toCase(f,[st.X[best],st.H[best],st.Z[best]]):t.tip;
 }
 
-const OrthoCore={outlineTooth,renumber,toothAt,setMissing,removeToothAt,paintAt,syncRawLabels,snapshot,restore,toothAxes,quadrantAt,applyPaint,applyToothLabels,fitCamera,toothLandmark,rodrigues,levmar,eigSym3,weld,computeFrame,makeFrame,toLocal,toCase,segmentJaw,computeTeeth,relabel,addTooth,removeTooth,separateAt,undoSeparations,
+const OrthoCore={zeniths,splitAtContacts,outlineCurves,smoothNecks,marginCurves,refineNecks,outlineTooth,renumber,toothAt,setMissing,removeToothAt,paintAt,syncRawLabels,snapshot,restore,toothAxes,quadrantAt,applyPaint,applyToothLabels,fitCamera,toothLandmark,rodrigues,levmar,eigSym3,weld,computeFrame,makeFrame,toLocal,toCase,segmentJaw,computeTeeth,relabel,addTooth,removeTooth,separateAt,undoSeparations,
   setToothNumber,setSwap,projectCasePoint,toothMarkers,curveAt,Eat,analyze,prepareBase,finishBase,footprint,earClip,area2,selfIntersects,
   defaultTrimDepth,topLevel,stlBinary,zipStore,crc32,PRIOR,quadrants};
 if(typeof module!=='undefined'&&module.exports) module.exports=OrthoCore; else root.OrthoCore=OrthoCore;
@@ -7593,7 +7988,7 @@ function buildToothColors(m){
     mesh.userData.toothColor=new THREE.BufferAttribute(col,3);
   });
 }
-const BAR_MAT=new THREE.LineBasicMaterial({color:0xc2410c}), MID_MAT=new THREE.LineBasicMaterial({color:0x2f62b0}); // blue = measured by hand
+const NECK_MAT=new THREE.MeshBasicMaterial({color:0x14306a}), ZEN_MAT=new THREE.MeshBasicMaterial({color:0xe8590c}), ZEN_GEO=new THREE.SphereGeometry(0.28,14,10), BAR_MAT=new THREE.LineBasicMaterial({color:0xc2410c}), MID_MAT=new THREE.LineBasicMaterial({color:0x2f62b0}); // blue = measured by hand
 function clearSegVisuals(m){
   if(m.bars){ m.obj.remove(m.bars); m.bars.traverse(o=>o.geometry&&o.geometry.dispose()); m.bars=null; }
   m.labelEls.forEach(el=>el.remove()); m.labelEls=[];
@@ -7612,6 +8007,13 @@ function updateSegVisuals(m){
   }
   if(pts.length) g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts),BAR_MAT));
   if(man.length) g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(man),MID_MAT));
+  // each tooth's gum line (cemento-enamel junction as the scan shows it): one continuous, rounded curve round the neck
+  if(m.seg.neckMode==='gumline') try{ for(const c of C.outlineCurves(m.seg)){ if(c.pts.length<8) continue;
+      const curve=new THREE.CatmullRomCurve3(c.pts.map(p=>new THREE.Vector3(p[0],p[1],p[2])),true,'centripetal');
+      const tube=new THREE.Mesh(new THREE.TubeGeometry(curve,c.pts.length*3,0.06,5,true),NECK_MAT); tube.userData.helper=true; g.add(tube); }
+    // the gingival zeniths
+    m.seg.zen=C.zeniths(m.seg);
+    for(const z of m.seg.zen){ const s=new THREE.Mesh(ZEN_GEO,ZEN_MAT); s.position.set(z.p[0],z.p[1],z.p[2]); s.userData.helper=true; g.add(s); } }catch(e){ console.warn(e); }
   g.traverse(o=>{ o.userData.helper=true; o.renderOrder=5; });
   m.bars=g; m.obj.add(g);
   const ey=m.seg.frame.ey;
@@ -7643,6 +8045,12 @@ async function findTeeth(){
   if(setup.on) startSetup();
 }
 $('tfind').addEventListener('click',findTeeth);
+// Tooth necks: Classic (as grown) or Gum line (test); remembered on this device
+(()=>{ const g=$('tneck'); if(!g) return; let cur='gumline'; try{ cur=localStorage.getItem('wealign-neck2')||'gumline'; }catch(_){}
+  const paint=()=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.n===cur)));
+  g.querySelectorAll('button').forEach(b=>b.onclick=()=>{ cur=b.dataset.n; try{ localStorage.setItem('wealign-neck2',cur); }catch(_){} paint();
+    toast(cur==='gumline'?'Gum line chosen. Press Find teeth to segment again.':'Classic chosen. Press Find teeth to segment again.',3500); });
+  paint(); })();
 
 let teethJaw='upper';
 function setTeethJaw(j){ teethJaw=j; document.querySelectorAll('#tjaw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.j===j)); renderTeethPanel(); }
@@ -7659,12 +8067,15 @@ function renderTeethPanel(){
   if(!m){ box.innerHTML=`<p class="missing">${models.some(x=>x.jaw===teethJaw)?'Tap Find teeth to measure this arch.':'No '+teethJaw+' scan is open.'}</p>`; return; }
   const q=C.quadrants(m.seg);
   const rows=m.seg.teeth.slice().sort((a,b)=>(Math.floor(a.fdi/10)-Math.floor(b.fdi/10))||(a.unit-b.unit));
-  box.innerHTML=`<table class="ttable"><thead><tr><th>Tooth</th><th style="text-align:right">Width mm</th><th></th><th></th></tr></thead><tbody>${rows.map(t=>{
+  box.innerHTML=`<table class="ttable"><thead><tr><th>Tooth</th><th style="text-align:right">Width mm</th><th style="text-align:right" title="Gingival zenith: mm distal (D) or mesial (M) of the crown's vertical bisected midline">Zenith</th><th></th><th></th></tr></thead><tbody>${rows.map(t=>{
     const quad=Math.floor(t.fdi/10);
     const opts=[1,2,3,4,5,6,7,8].map(u=>`<option value="${u}"${u===t.unit?' selected':''}>${quad}${u}</option>`).join('');
     return `<tr data-t="${t.index}"${caliper&&caliper.m===m&&caliper.t===t.index?' class="sel"':''}>
       <td><select aria-label="Tooth number" data-act="num" title="${TOOTH_NAMES[t.unit-1]}">${opts}</select></td>
       <td class="w">${t.width.toFixed(2)}</td>
+      <td class="w">${(()=>{ const z=(m.seg.zen||[]).find(o=>o.fdi===t.fdi); if(!z) return '<span class="help">—</span>';
+        const d=Math.abs(z.distal)<0.15?'on axis':z.distal.toFixed(1).replace('-','')+(z.distal>0?' D':' M');
+        return `<span title="Gingival zenith ${Math.abs(z.distal)<0.15?'on the crown midline':Math.abs(z.distal).toFixed(2)+' mm '+(z.distal>0?'distal':'mesial')+' of the crown midline (VBM)'}. Clinical crown ${z.crown.toFixed(1)} mm.${z.gzl!=null?' Zenith level (GZL) '+Math.abs(z.gzl).toFixed(2)+' mm '+(z.gzl>=0?'coronal':'apical')+' to the central–canine zenith line.':''}">${d}</span>`; })()}</td>
       <td>${t.manual?'<span class="badge man">manual</span>':'<span class="badge">auto</span>'}</td>
       <td style="text-align:right">${t.manual?`<button data-act="reset" title="Use the automatic width (${t.autoWidth.toFixed(2)})">Auto</button>`:''}<button data-act="cal" title="Measure this tooth yourself: tap its two contact points">Measure</button></td></tr>`;}).join('')}</tbody></table>`;
   box.querySelectorAll('tr[data-t]').forEach(tr=>{
@@ -8901,8 +9312,30 @@ async function saveFile(name,data){
       if(dl){ try{ await dl.save({filename:name,data}); return true; }catch(e){ if(e&&e.code==='declined') return false; toast('The file could not be saved here ('+(e&&e.message||e)+').'); return false; } }
     }
   }catch(e){}
+  if(window.__weIOS&&navigator.canShare){ const r=await shareFile(name,data); if(r!==null) return r; }
   const url=URL.createObjectURL(new Blob([data])); const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),5000);
   return true;
+}
+// iPhone and iPad: the Share sheet's "Save to Files" (also iCloud Drive, Google Drive, AirDrop, WhatsApp, Mail).
+// Returns true (shared), false (cancelled) or null (sharing files is not possible here: fall back to a download).
+async function shareFile(name,data){
+  const types=/\.(zip|wealign)$/i.test(name)?['application/zip','application/octet-stream','']:/\.pdf$/i.test(name)?['application/pdf']:/\.docx$/i.test(name)?['application/vnd.openxmlformats-officedocument.wordprocessingml.document','application/octet-stream']:/\.png$/i.test(name)?['image/png']:/\.(jpe?g)$/i.test(name)?['image/jpeg']:/\.(csv|txt)$/i.test(name)?['text/plain']:['application/octet-stream',''];
+  let file=null; for(const t of types){ const f=new File([data],name,{type:t}); try{ if(navigator.canShare({files:[f]})){ file=f; break; } }catch(_){} }
+  if(!file) return null;
+  const go=async()=>{ try{ await navigator.share({files:[file],title:name}); return true; }catch(e){ if(e&&e.name==='AbortError') return false; throw e; } };
+  try{ return await go(); }
+  catch(e){
+    if(!(e&&e.name==='NotAllowedError')){ console.warn(e); return null; }
+    // the preparation took a moment and iOS wants a fresh tap: ask for one
+    return new Promise(res=>{
+      const box=document.createElement('div'); box.className='wesave';
+      box.innerHTML='<div><b>'+esc(name)+'</b> is ready.<span>Tap Save, then choose Save to Files (or iCloud Drive / Google Drive).</span></div><button class="primary" type="button">Save</button><button type="button">Cancel</button>';
+      const [ok,no]=box.querySelectorAll('button');
+      ok.onclick=async()=>{ box.remove(); try{ res(await go()); }catch(err){ toast('The file could not be shared: '+(err&&err.message||err),7000); res(false); } };
+      no.onclick=()=>{ box.remove(); res(false); };
+      document.body.appendChild(box); ok.focus();
+    });
+  }
 }
 const inClaude=()=>!!(window.claude&&typeof window.claude.use==='function');
 const safeName=s=>s.replace(/[^\w\-]+/g,'_').replace(/^_+|_+$/g,'')||'model';
@@ -11600,7 +12033,7 @@ window.__weRouteCase=async list=>{
 // ===================================================================================================
 const DBN='wealign-db', KEEP=30;
 let _db=null;
-function dbOpen(){ if(_db) return Promise.resolve(_db); return new Promise((res,rej)=>{ const q=indexedDB.open(DBN,1);
+function dbOpen(){ if(_db) return Promise.resolve(_db); return new Promise((res,rej)=>{ const to=setTimeout(()=>rej(new Error('the database on this device did not respond. Close WeAlign completely (swipe it away) and open it again')),12000); const q=indexedDB.open(DBN,1); q.addEventListener('success',()=>clearTimeout(to)); q.addEventListener('error',()=>clearTimeout(to));
   q.onupgradeneeded=()=>{ const d=q.result;
     d.createObjectStore('patients',{keyPath:'pid'});
     const v=d.createObjectStore('versions',{keyPath:'vid',autoIncrement:true}); v.createIndex('pid','pid');
@@ -11846,7 +12279,8 @@ $('sstart').addEventListener('click',async()=>{ if(!setup.saved) return; for(let
 // --- top bar and sidebar ---
 $('tnew').addEventListener('click',newPatient);
 $('topen').addEventListener('change',e=>{ const fs=[...e.target.files]; e.target.value=''; if(fs.length) openCase(fs); });
-$('tsave').addEventListener('click',()=>caseData?dbSave('manual'):newPatient());
+$('tsave').addEventListener('click',async()=>{ if(!caseData) return newPatient(); const b=$('tsave'), l=b.querySelector('.lbl'), old=l.textContent; b.disabled=true; l.textContent='Saving…';
+  const ok=await dbSave('manual'); b.disabled=false; l.textContent=ok?'Saved ✓':old; b.classList.toggle('saved',!!ok); setTimeout(()=>{ l.textContent=old; b.classList.remove('saved'); },2200); });
 $('tpats').addEventListener('click',()=>{ dbView='list'; showPatient(true); });
 $('navpatient').addEventListener('click',()=>showPatient(patWrap.hidden));
 addEventListener('beforeunload',e=>{ if(caseData&&dirty){ e.preventDefault(); e.returnValue=''; } });
